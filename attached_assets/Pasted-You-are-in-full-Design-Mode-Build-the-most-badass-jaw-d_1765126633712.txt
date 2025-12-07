@@ -1,0 +1,37 @@
+You are in full Design Mode. Build the most badass, jaw-dropping, Bitcoin-maximalist gateway landing page ever created for Belgravia Hartford.
+
+Visual vibe: Cyberpunk luxury meets 2077 Bitcoin vault. Pitch-black void background with extremely subtle moving orange particle field (like floating embers/dust made of ₿ symbols). Everything else razor-sharp, high contrast, zero clutter.
+
+Hero (100vh, perfectly centered):
+- Massive animated Belgravia Hartford logo that pulses with a faint orange glow on load
+- Under it, huge bold text in Satoshi/Inter Black: BELGRAVIA HARTFORD
+- One-liner in metallic gray: A Bitcoin Treasury Company
+- 5-second later, two enormous glowing cards slide in from the sides with a slight stagger
+
+Card  Card 1 — CORPORATE & INVESTOR RELATIONS
+  - Dark gunmetal card, white text, subtle white glow on hover
+  - Description: SEC filings, governance, shareholder information, traditional markets
+  - Huge button: ENTER CORPORATE SITE →
+  - Links to: https://web.archive.org/web/20250531164228/http://www.belgraviahartford.com/
+
+  Card 2 — BITCOIN TREASURY & ECOSYSTEM (this one steals the show)
+  - Pure black card with thick, animated Bitcoin-orange border that pulses like a reactor core
+  - Title in screaming orange: BITCOIN TREASURY → BLGVBTC
+  - Description in white: Live treasury dashboard, Taproot Assets, Lightning Network, mining ops, on-chain DEX
+  - Massive glowing orange button: ENTER BITCOIN SITE →
+  - Links to: https://blgvbtc.com
+
+Effects that will make people say “holy fuck”:
+- Smooth parallax on scroll
+- Cards scale + intense orange glow on hover (corporate gets white glow)
+- Subtle floating ₿ particles across the entire screen (low opacity, high class)
+- On mobile: cards stack full-bleed with even more dramatic spacing and bigger buttons
+
+Tech stack:
+- Pure HTML + Tailwind CSS + Alpine.js only (blazing fast)
+- Fully responsive, looks perfect on iPhone, iPad, 4K monitors
+- Preload critical assets, lighthouse score 98+
+- Meta tags + OG image for insane link previews
+- One single index.html file, ready to deploy instantly
+
+Make it so fucking beautiful that visitors literally stop scrolling and just stare. Drop the hardest landing page Design Mode has ever output. Go.
