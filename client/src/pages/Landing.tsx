@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { Link } from "wouter";
 import ParticleBackground from "@/components/ParticleBackground";
 import logoImg from "@assets/generated_images/belgravia_hartford_cyberpunk_logo.png";
 import { ArrowRight, ExternalLink } from "lucide-react";
@@ -62,33 +63,32 @@ export default function Landing() {
           <div className="absolute inset-0 top-[35vh] md:top-0 z-20 flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 px-4 md:px-20 w-full pointer-events-none">
             
             {/* Card 1: Corporate */}
-            <motion.a
-              href="https://web.archive.org/web/20250531164228/http://www.belgraviahartford.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              initial={{ x: -100, opacity: 0 }}
-              animate={{ x: 0, opacity: 1 }}
-              transition={{ duration: 0.8, ease: "easeOut" }}
-              whileHover={{ scale: 1.02, y: -5 }}
-              className="pointer-events-auto w-full md:w-[600px] h-[300px] md:h-[400px] bg-gradient-to-br from-zinc-900 to-zinc-950 border border-zinc-800 rounded-xl p-8 md:p-12 flex flex-col justify-between group hover:border-white/50 hover:shadow-[0_0_30px_rgba(255,255,255,0.1)] transition-all duration-300 relative overflow-hidden mt-[15vh] md:mt-[30vh]"
-            >
-              <div className="absolute top-0 right-0 p-4 opacity-20 group-hover:opacity-100 transition-opacity">
-                 <ExternalLink className="w-6 h-6" />
-              </div>
-              
-              <div>
-                <h2 className="text-2xl md:text-3xl font-bold font-display text-white mb-4 group-hover:text-glow transition-all">
-                  CORPORATE & INVESTOR RELATIONS
-                </h2>
-                <p className="text-zinc-400 text-sm md:text-base font-tech leading-relaxed max-w-sm">
-                  SEC filings, governance, shareholder information, traditional markets data and historical archives.
-                </p>
-              </div>
+            <Link href="/corporate">
+              <motion.div
+                initial={{ x: -100, opacity: 0 }}
+                animate={{ x: 0, opacity: 1 }}
+                transition={{ duration: 0.8, ease: "easeOut" }}
+                whileHover={{ scale: 1.02, y: -5 }}
+                className="cursor-pointer pointer-events-auto w-full md:w-[600px] h-[300px] md:h-[400px] bg-gradient-to-br from-zinc-900 to-zinc-950 border border-zinc-800 rounded-xl p-8 md:p-12 flex flex-col justify-between group hover:border-white/50 hover:shadow-[0_0_30px_rgba(255,255,255,0.1)] transition-all duration-300 relative overflow-hidden mt-[15vh] md:mt-[30vh]"
+              >
+                <div className="absolute top-0 right-0 p-4 opacity-20 group-hover:opacity-100 transition-opacity">
+                  <ArrowRight className="w-6 h-6 text-white" />
+                </div>
+                
+                <div>
+                  <h2 className="text-2xl md:text-3xl font-bold font-display text-white mb-4 group-hover:text-glow transition-all">
+                    CORPORATE & INVESTOR RELATIONS
+                  </h2>
+                  <p className="text-zinc-400 text-sm md:text-base font-tech leading-relaxed max-w-sm">
+                    SEC filings, governance, shareholder information, traditional markets data and historical archives.
+                  </p>
+                </div>
 
-              <div className="flex items-center text-white font-bold tracking-widest text-sm md:text-lg mt-auto group-hover:translate-x-2 transition-transform duration-300">
-                ENTER CORPORATE SITE <ArrowRight className="ml-3 w-5 h-5" />
-              </div>
-            </motion.a>
+                <div className="flex items-center text-white font-bold tracking-widest text-sm md:text-lg mt-auto group-hover:translate-x-2 transition-transform duration-300">
+                  ENTER CORPORATE SITE <ArrowRight className="ml-3 w-5 h-5" />
+                </div>
+              </motion.div>
+            </Link>
 
             {/* Card 2: Bitcoin Treasury */}
             <motion.a

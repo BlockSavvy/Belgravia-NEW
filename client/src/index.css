@@ -24,6 +24,7 @@
   --font-display: 'Orbitron', sans-serif;
   --font-sans: 'Inter', sans-serif;
   --font-tech: 'Rajdhani', sans-serif;
+  --font-serif: 'Playfair Display', serif;
 }
 
 @layer base {
