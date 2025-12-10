@@ -6,12 +6,15 @@ import cityBg from "@assets/generated_images/b&w_minimalist_city_architecture.pn
 
 // Placeholder data from the scrape
 const teamMembers = [
-  { name: "Mehdi Azodi", role: "President & CEO", bio: "Over 25 years' experience in capital markets. Leading the transition to a Bitcoin Standard." },
-  { name: "Andy Le", role: "Chief Financial Officer", bio: "CPA with the Company since 2017. Expert in digital asset treasury accounting and reporting." },
-  { name: "Hang Tran", role: "Comptroller", bio: "CPA, CGA with the Company since 2006. Oversees all accounting operations and compliance." },
-  { name: "Hon. Pierre Pettigrew", role: "Independent Director", bio: "Former Canadian Minister of International Trade and Minister of Foreign Affairs." },
-  { name: "Ernest Angelo Jr.", role: "Independent Director", bio: "Former Mayor of Midland, Texas. Managing Partner at Discovery Exploration." },
-  { name: "Ava Tahmasebi", role: "Independent Director", bio: "Seasoned executive, CEO of Startup Station. Expert in tech innovation ecosystems." },
+  { name: "Mehdi Azodi", role: "President & CEO", bio: "25+ years in capital markets. Former CEO of IC Potash. Leading the company's strategic pivot to a Bitcoin Treasury Standard." },
+  { name: "Matthew Aiyash", role: "Technical Advisor", bio: "Leading infrastructure and Bitcoin strategy. Treasury Committee member focusing on BTC strategy and fintech innovation." },
+  { name: "Tim Kotzman", role: "Strategic Advisor", bio: "Bitcoin thought-leader, creator of Bitcoin Treasuries Podcast, and co-host of Bitcoin Treasuries NYC Unconference." },
+  { name: "Andy Le", role: "Chief Financial Officer", bio: "CPA with the Company since 2017. Expert in digital asset treasury accounting and reporting. Mentors at UBC." },
+  { name: "Hang Tran", role: "Comptroller", bio: "CPA, CGA with 19+ years at Belgravia. Oversees all accounting operations and compliance." },
+  { name: "Patrick Wood", role: "Independent Director", bio: "25-year capital markets veteran (BMO, CIBC). CEO of DelphX Capital Markets. Expert in fixed-income solutions." },
+  { name: "Hon. Pierre Pettigrew", role: "Independent Director", bio: "Former Canadian Minister of International Trade and Minister of Foreign Affairs. Executive Advisor at Deloitte." },
+  { name: "Ernest Angelo Jr.", role: "Independent Director", bio: "Former Mayor of Midland, Texas. Co-Manager of Reagan Presidential campaign. Managing Partner at Discovery Exploration." },
+  { name: "Ava Tahmasebi", role: "Independent Director", bio: "CEO of Startup Station. Mentored 50+ startups. 10+ years experience in fostering innovation ecosystems." },
 ];
 
 const documents = [
