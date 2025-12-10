@@ -121,7 +121,7 @@ export default function Landing() {
                     <Zap className="w-6 h-6 fill-bitcoin" />
                     <span className="text-xs font-mono tracking-widest uppercase">BLGVBTC.com</span>
                   </div>
-                  <span className="bg-bitcoin/10 text-bitcoin border border-bitcoin/20 px-2 py-1 text-[10px] font-mono tracking-wider rounded-sm">BLGVBTC</span>
+                  <span className="bg-bitcoin/10 text-bitcoin border border-bitcoin/20 px-2 py-1 text-[10px] font-mono tracking-wider rounded-sm">ON-CHAIN / LIGHTNING</span>
                 </div>
 
                 <h2 className="text-3xl md:text-4xl font-black font-display text-white mb-4 tracking-tight drop-shadow-lg">
