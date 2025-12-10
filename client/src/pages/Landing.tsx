@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "wouter";
 import ParticleBackground from "@/components/ParticleBackground";
-import logoImg from "@assets/generated_images/sleek_obsidian_3d_abstract_logo.png";
+import logoImg from "@assets/Untitled_design_1765351905265.png";
 import { ArrowRight, Building2, Zap, Globe, FileText } from "lucide-react";
 
 export default function Landing() {
