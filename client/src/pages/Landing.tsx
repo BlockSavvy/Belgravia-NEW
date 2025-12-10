@@ -24,16 +24,19 @@ export default function Landing() {
         
         {/* Animated Logo */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.8, filter: "blur(10px)" }}
+          initial={{ opacity: 0, scale: 0.8, filter: "blur(20px)" }}
           animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
-          transition={{ duration: 1.2, ease: "easeOut" }}
-          className="relative mb-8 group"
+          transition={{ duration: 1.5, ease: "easeOut" }}
+          whileHover={{ scale: 1.1, filter: "brightness(1.2)" }}
+          className="relative mb-8 group cursor-pointer"
         >
-          <div className="absolute inset-0 bg-bitcoin/10 blur-[60px] rounded-full opacity-40 animate-pulse-glow" />
-          <img 
+          <div className="absolute inset-0 bg-bitcoin/20 blur-[60px] rounded-full opacity-40 animate-pulse-glow" />
+          <motion.img 
             src={logoImg} 
             alt="Belgravia Hartford Logo" 
             className="w-40 h-40 md:w-56 md:h-56 object-contain relative z-10 drop-shadow-2xl"
+            animate={{ y: [0, -10, 0] }}
+            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
           />
         </motion.div>
 
@@ -80,7 +83,7 @@ export default function Landing() {
                 <div className="relative z-10">
                   <div className="flex items-center gap-3 mb-6 text-zinc-500 group-hover:text-white transition-colors">
                     <Building2 className="w-6 h-6" />
-                    <span className="text-xs font-mono tracking-widest uppercase">Legacy Operations</span>
+                    <span className="text-xs font-mono tracking-widest uppercase">BelgraviaHartford.com</span>
                   </div>
                   
                   <h2 className="text-3xl md:text-4xl font-bold font-sans text-white mb-4 tracking-tight group-hover:text-zinc-200 transition-colors">
