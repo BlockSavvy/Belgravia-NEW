@@ -5,6 +5,14 @@ import { ArrowRight, FileText, Download, ChevronDown, Menu, X, Globe, User, Tren
 import cityBg from "@assets/generated_images/b&w_minimalist_city_architecture.png";
 
 // Placeholder data from the scrape
+const newsItems = [
+  { date: "May 28, 2025", title: "Belgravia Hartford Secures USD $5 Million Credit Facility from Round13 Digital Asset Fund LP to Expand BTC Holdings", category: "Press Release" },
+  { date: "May 15, 2025", title: "Belgravia Hartford Corporate Update: Parallel Logic partners with Protofire and Diadata", category: "Corporate Update" },
+  { date: "Dec 04, 2025", title: "Q3 2025 Financial Statements & MD&A Released", category: "Financials" },
+  { date: "Nov 24, 2025", title: "Annual General Meeting Results - Patrick Wood Elected as Director", category: "Corporate" },
+  { date: "Oct 31, 2025", title: "Debenture Repricing & Bitcoin Treasury Framework: 83.14 BTC Holdings", category: "Corporate Update" },
+];
+
 const teamMembers = [
   { name: "Mehdi Azodi", role: "President & CEO", bio: "25+ years in capital markets. Former CEO of IC Potash. Leading the company's strategic pivot to a Bitcoin Treasury Standard." },
   { name: "Matthew Aiyash", role: "Technical Advisor", bio: "Leading infrastructure and Bitcoin strategy. Treasury Committee member focusing on BTC strategy and fintech innovation." },
@@ -209,6 +217,40 @@ export default function CorporateHome() {
                  </p>
               </div>
            </div>
+        </div>
+      </section>
+
+      {/* News & Press Section */}
+      <section id="news" className="py-24 bg-gray-50 border-t border-gray-100">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="flex flex-col md:flex-row justify-between items-end mb-16">
+            <div>
+              <h2 className="text-4xl font-serif text-gray-900 mb-2">News & Updates</h2>
+              <p className="text-gray-500 max-w-md">Recent press releases and corporate announcements.</p>
+            </div>
+            <a href="#" className="hidden md:inline-flex items-center gap-2 text-sm font-bold border-b border-black pb-1 hover:text-bitcoin hover:border-bitcoin transition-colors">
+              VIEW ARCHIVE <ArrowRight size={14} />
+            </a>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {newsItems.map((item, i) => (
+              <div key={i} className="bg-white p-8 border border-gray-200 hover:border-black transition-all duration-300 group cursor-pointer flex flex-col justify-between h-full">
+                <div>
+                  <div className="flex justify-between items-center mb-4">
+                    <span className="text-xs font-mono uppercase tracking-wider text-gray-400">{item.date}</span>
+                    <span className="text-[10px] font-bold uppercase tracking-widest bg-gray-100 px-2 py-1 rounded-sm text-gray-500 group-hover:bg-black group-hover:text-white transition-colors">{item.category}</span>
+                  </div>
+                  <h3 className="text-lg font-medium text-gray-900 leading-snug group-hover:text-black mb-4">{item.title}</h3>
+                </div>
+                <div className="pt-6 border-t border-gray-100 mt-auto">
+                   <span className="text-xs font-bold uppercase tracking-widest flex items-center gap-2 text-gray-400 group-hover:text-black transition-colors">
+                     Read Release <ArrowRight size={12} />
+                   </span>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
