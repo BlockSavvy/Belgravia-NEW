@@ -91,50 +91,50 @@ export default function CorporateHome() {
       )}
 
       {/* Hero Section */}
-      <header id="about" className="relative min-h-[90vh] flex items-center justify-center overflow-hidden pt-20">
+      <header id="about" className="relative min-h-[90vh] flex items-center justify-center overflow-hidden pt-20 bg-slate-900">
         <div className="absolute inset-0 z-0">
-          <img src={cityBg} alt="City Skyline" className="w-full h-full object-cover filter grayscale contrast-[1.1] brightness-125" />
-          <div className="absolute inset-0 bg-white/80 mix-blend-hard-light" />
-          <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-transparent to-white" />
+          <img src={cityBg} alt="City Skyline" className="w-full h-full object-cover opacity-20 mix-blend-overlay" />
+          <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-900/95 to-slate-800" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-amber-500/10 via-transparent to-transparent" />
         </div>
         
-        <div className="relative z-10 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-          <div className="text-left">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+          <div className="text-left text-white">
             <motion.div 
                initial={{ opacity: 0, x: -20 }}
                animate={{ opacity: 1, x: 0 }}
                transition={{ duration: 0.8 }}
-               className="inline-block border-b-2 border-black mb-6 pb-1 text-xs font-bold tracking-[0.2em] uppercase"
+               className="inline-block border-b-2 border-bitcoin mb-6 pb-1 text-xs font-bold tracking-[0.2em] uppercase text-bitcoin"
             >
-              The Bitcoin Standard
+              Est. 2011 • Investment Holdings
             </motion.div>
             <motion.h1 
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut" }}
-              className="text-6xl md:text-7xl lg:text-8xl font-serif font-medium text-black mb-8 tracking-tight leading-[0.9]"
+              className="text-5xl md:text-7xl lg:text-8xl font-serif font-medium text-white mb-8 tracking-tight leading-[0.95]"
             >
-              Capital <br/><span className="italic text-gray-400">Preservation</span>
+              Prudent <br/><span className="text-gray-400 italic">Evolution</span>
             </motion.h1>
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-              className="text-lg md:text-xl text-gray-600 font-light max-w-lg leading-relaxed mb-10"
+              className="text-lg md:text-xl text-gray-300 font-light max-w-lg leading-relaxed mb-10"
             >
-              Belgravia Hartford is a publicly traded investment holding company pioneering the adoption of Bitcoin as a primary treasury reserve asset.
+              Belgravia Hartford is a publicly traded investment holding company. We are transitioning our treasury to a Bitcoin Standard to preserve shareholder value in an era of monetary expansion.
             </motion.p>
             
             <motion.div
                initial={{ opacity: 0 }}
                animate={{ opacity: 1 }}
                transition={{ delay: 0.4 }}
-               className="flex flex-wrap gap-8"
+               className="flex flex-wrap gap-12"
             >
                {stats.map((stat, i) => (
-                 <div key={i}>
-                   <div className="text-3xl font-bold font-display">{stat.value}</div>
-                   <div className="text-xs text-gray-500 uppercase tracking-wider font-mono mt-1">{stat.label}</div>
+                 <div key={i} className="border-l border-white/20 pl-4">
+                   <div className="text-3xl font-bold font-display text-white">{stat.value}</div>
+                   <div className="text-xs text-gray-400 uppercase tracking-wider font-mono mt-1">{stat.label}</div>
                  </div>
                ))}
             </motion.div>
@@ -144,29 +144,36 @@ export default function CorporateHome() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, delay: 0.3 }}
-            className="hidden md:block relative h-[600px] bg-gray-100 border border-gray-200 p-8 shadow-2xl"
+            className="hidden md:block relative h-[500px] bg-white/5 backdrop-blur-sm border border-white/10 p-8 shadow-2xl rounded-sm"
           >
              {/* Abstract Financial Visualization */}
-             <div className="absolute inset-0 border-[0.5px] border-gray-300 m-4" />
-             <div className="h-full flex flex-col justify-between relative z-10">
+             <div className="absolute inset-0 border-[0.5px] border-white/10 m-4 pointer-events-none" />
+             <div className="h-full flex flex-col justify-between relative z-10 text-white">
                 <div className="flex justify-between items-start">
-                   <div className="w-12 h-12 border border-black rounded-full flex items-center justify-center">
+                   <div className="w-12 h-12 border border-white/20 rounded-full flex items-center justify-center">
                      <TrendingUp size={20} />
                    </div>
                    <div className="text-right">
-                     <div className="text-4xl font-mono font-light">2025</div>
-                     <div className="text-xs uppercase tracking-widest text-gray-500">Strategic Pivot</div>
+                     <div className="text-4xl font-mono font-light text-bitcoin">2025</div>
+                     <div className="text-xs uppercase tracking-widest text-gray-400">Strategic Pivot</div>
+                   </div>
+                </div>
+                
+                <div className="flex-grow flex items-center justify-center">
+                   <div className="text-center space-y-2">
+                      <div className="text-6xl font-serif text-white/10">BTC</div>
+                      <div className="text-sm font-mono text-bitcoin uppercase tracking-widest">Reserve Asset</div>
                    </div>
                 </div>
                 
                 <div className="space-y-6">
-                   <h3 className="text-2xl font-serif leading-snug">
-                     "Bitcoin is the only economic entity where the supply is unaffected by the demand."
+                   <h3 className="text-xl font-serif leading-snug text-gray-200 italic">
+                     "The most pristine collateral in the global financial system."
                    </h3>
-                   <div className="h-px bg-gray-300 w-full" />
-                   <div className="flex justify-between text-xs font-mono text-gray-500">
+                   <div className="h-px bg-white/10 w-full" />
+                   <div className="flex justify-between text-xs font-mono text-gray-400">
+                      <span>CSE: BLGV</span>
                       <span>SYSTEMATIC ACCUMULATION</span>
-                      <span>0.5x NAV</span>
                    </div>
                 </div>
              </div>
