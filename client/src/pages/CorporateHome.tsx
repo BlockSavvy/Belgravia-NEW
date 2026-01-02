@@ -14,15 +14,15 @@ const newsItems = [
 ];
 
 const teamMembers = [
-  { name: "Mehdi Azodi", role: "President & CEO", bio: "25+ years in capital markets. Former CEO of IC Potash. Leading the company's strategic pivot to a Bitcoin Treasury Standard." },
-  { name: "Matthew Aiyash", role: "Technical Advisor", bio: "Leading infrastructure and Bitcoin strategy. Treasury Committee member focusing on BTC strategy and fintech innovation." },
-  { name: "Tim Kotzman", role: "Strategic Advisor", bio: "Bitcoin thought-leader, creator of Bitcoin Treasuries Podcast, and co-host of Bitcoin Treasuries NYC Unconference." },
-  { name: "Andy Le", role: "Chief Financial Officer", bio: "CPA with the Company since 2017. Expert in digital asset treasury accounting and reporting. Mentors at UBC." },
-  { name: "Hang Tran", role: "Comptroller", bio: "CPA, CGA with 19+ years at Belgravia. Oversees all accounting operations and compliance." },
-  { name: "Patrick Wood", role: "Independent Director", bio: "25-year capital markets veteran (BMO, CIBC). CEO of DelphX Capital Markets. Expert in fixed-income solutions." },
-  { name: "Hon. Pierre Pettigrew", role: "Independent Director", bio: "Former Canadian Minister of International Trade and Minister of Foreign Affairs. Executive Advisor at Deloitte." },
-  { name: "Ernest Angelo Jr.", role: "Independent Director", bio: "Former Mayor of Midland, Texas. Co-Manager of Reagan Presidential campaign. Managing Partner at Discovery Exploration." },
-  { name: "Ava Tahmasebi", role: "Independent Director", bio: "CEO of Startup Station. Mentored 50+ startups. 10+ years experience in fostering innovation ecosystems." },
+  { name: "Mehdi Azodi", role: "President & CEO", bio: "25+ years in capital markets. Former CEO of IC Potash. Leading the company's strategic pivot to a Bitcoin Treasury Standard.", image: "/images/team/Mehdi-Azodi-300x300.png" },
+  { name: "Matthew Aiyash", role: "Technical Advisor", bio: "Leading infrastructure and Bitcoin strategy. Treasury Committee member focusing on BTC strategy and fintech innovation.", image: null },
+  { name: "Tim Kotzman", role: "Strategic Advisor", bio: "Bitcoin thought-leader, creator of Bitcoin Treasuries Podcast, and co-host of Bitcoin Treasuries NYC Unconference.", image: null },
+  { name: "Andy Le", role: "Chief Financial Officer", bio: "CPA with the Company since 2017. Expert in digital asset treasury accounting and reporting. Mentors at UBC.", image: "/images/team/Andy-Le-300x300.png" },
+  { name: "Hang Tran", role: "Comptroller", bio: "CPA, CGA with 19+ years at Belgravia. Oversees all accounting operations and compliance.", image: "/images/team/Hang-Tran-300x300.png" },
+  { name: "Patrick Wood", role: "Independent Director", bio: "25-year capital markets veteran (BMO, CIBC). CEO of DelphX Capital Markets. Expert in fixed-income solutions.", image: null },
+  { name: "Hon. Pierre Pettigrew", role: "Independent Director", bio: "Former Canadian Minister of International Trade and Minister of Foreign Affairs. Executive Advisor at Deloitte.", image: "/images/team/Pierre-Pettigrew-300x300.png" },
+  { name: "Ernest Angelo Jr.", role: "Independent Director", bio: "Former Mayor of Midland, Texas. Co-Manager of Reagan Presidential campaign. Managing Partner at Discovery Exploration.", image: "/images/team/Ernest-Angelo-Jr-300x300.png" },
+  { name: "Ava Tahmasebi", role: "Independent Director", bio: "CEO of Startup Station. Mentored 50+ startups. 10+ years experience in fostering innovation ecosystems.", image: "/images/team/Ava-Tahmasebi-300x300-1.png" },
 ];
 
 const documents = [
@@ -83,6 +83,7 @@ export default function CorporateHome() {
             <a href="#team" onClick={() => setMobileMenuOpen(false)}>Leadership</a>
             <a href="#governance" onClick={() => setMobileMenuOpen(false)}>Governance</a>
             <a href="#financials" onClick={() => setMobileMenuOpen(false)}>Investors</a>
+            <a href="#contact" onClick={() => setMobileMenuOpen(false)}>Contact</a>
             <a href="https://blgvbtc.com" className="text-bitcoin font-bold flex items-center gap-2 text-xl font-sans uppercase tracking-widest mt-8">
               Bitcoin Treasury <ArrowRight />
             </a>
@@ -274,6 +275,15 @@ export default function CorporateHome() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
             {teamMembers.map((member, i) => (
               <div key={i} className="group border-b border-gray-200 pb-8 hover:border-black transition-colors duration-500">
+                <div className="w-24 h-24 mb-6 rounded-full overflow-hidden bg-gray-100 relative grayscale group-hover:grayscale-0 transition-all duration-500">
+                  {member.image ? (
+                    <img src={member.image} alt={member.name} className="w-full h-full object-cover" />
+                  ) : (
+                    <div className="w-full h-full flex items-center justify-center text-gray-300">
+                      <User size={32} />
+                    </div>
+                  )}
+                </div>
                 <h3 className="text-2xl font-medium text-gray-900 mb-2 font-serif group-hover:pl-4 transition-all duration-300">{member.name}</h3>
                 <p className="text-xs font-bold tracking-[0.1em] uppercase text-gray-400 mb-4 group-hover:pl-4 transition-all duration-300 delay-75">{member.role}</p>
                 <p className="text-sm text-gray-600 leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity group-hover:pl-4 transition-all duration-300 delay-100">
@@ -332,12 +342,43 @@ export default function CorporateHome() {
                <p className="text-gray-400 text-sm mb-8 leading-relaxed">
                  For detailed inquiries regarding shareholder information, treasury audits, or governance matters.
                </p>
-               <button className="w-full py-4 border border-white/20 hover:bg-white hover:text-black transition-all uppercase tracking-widest text-xs font-bold">
+               <a href="#contact" className="inline-block w-full py-4 border border-white/20 hover:bg-white hover:text-black transition-all uppercase tracking-widest text-xs font-bold">
                  Contact IR
-               </button>
+               </a>
             </div>
           </div>
 
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="py-24 bg-gray-50 border-t border-gray-200">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+           <h2 className="text-4xl font-serif text-gray-900 mb-4">Contact Us</h2>
+           <p className="text-gray-600 mb-12">
+             For general inquiries or investor relations, please reach out directly.
+           </p>
+           
+           <div className="grid md:grid-cols-2 gap-8 text-left max-w-2xl mx-auto">
+              <div className="bg-white p-8 border border-gray-100 shadow-sm">
+                 <h4 className="text-sm font-bold uppercase tracking-widest text-gray-900 mb-4">Head Office</h4>
+                 <address className="not-italic text-gray-600 text-sm leading-loose">
+                   Belgravia Hartford Capital Inc.<br/>
+                   82 Richmond Street East<br/>
+                   Toronto, Ontario M5C 1P1<br/>
+                   Canada
+                 </address>
+              </div>
+              
+              <div className="bg-white p-8 border border-gray-100 shadow-sm">
+                 <h4 className="text-sm font-bold uppercase tracking-widest text-gray-900 mb-4">Direct Contact</h4>
+                 <div className="text-gray-600 text-sm leading-loose space-y-2">
+                   <p><span className="font-bold text-black">Email:</span> info@belgraviahartford.com</p>
+                   <p><span className="font-bold text-black">Phone:</span> +1 (416) 304-9935</p>
+                   <p className="text-xs text-gray-400 mt-4">For media inquiries, please label subject line "MEDIA"</p>
+                 </div>
+              </div>
+           </div>
         </div>
       </section>
 

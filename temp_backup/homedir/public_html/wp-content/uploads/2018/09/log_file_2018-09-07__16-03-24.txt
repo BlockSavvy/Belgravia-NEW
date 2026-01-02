@@ -1,0 +1,40 @@
+
+---Downloaded files---
+The import files for: Demo Import were successfully downloaded!
+Initial max execution time = 660
+Files info:
+Site URL = http://roble.cloudaccess.host
+Data file = /mnt/data/vhosts/casite-962460.cloudaccess.net/httpdocs/wp-content/themes/invested-progression//demo/content.xml
+Widget file = /mnt/data/vhosts/casite-962460.cloudaccess.net/httpdocs/wp-content/themes/invested-progression//demo/widgets.json
+Customizer file = /mnt/data/vhosts/casite-962460.cloudaccess.net/httpdocs/wp-content/themes/invested-progression//demo/theme_option.dat
+Redux files:
+not defined!
+
+---Importing widgets---
+Sidebar : 
+
+Search - No Title - Widget already exists
+Archives - No Title - Widget already exists
+Meta - No Title - Widget already exists
+Pro: Social Icons - Social Icons - Imported
+
+Footer Widgets : 
+
+Text - San Francisco HQ - Imported
+Custom Menu - About - Imported
+Custom Menu - Legal - Imported
+Meta - No Title - Imported
+
+Footer Second Row Widgets : 
+
+Pro: Social Icons - Let’s Talk Business - Imported
+Pro: Social Icons - Social - Imported
+mc4wp_form_widget - Newsletter - Site does not support widget
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---pt-ocdi/after_import---
+ Slider processed

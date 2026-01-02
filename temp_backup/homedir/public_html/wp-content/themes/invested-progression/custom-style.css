@@ -1,0 +1,370 @@
+/**** Custom css *****/
+
+
+.documents-custom-class p {
+    font-size: 18px;
+    font-weight: 300;
+    color: #32302b;
+}
+.custom-link a{
+	color: #111 !important;
+	display: inline-block;
+	margin-left: 40px;
+	text-transform: uppercase;
+	padding-right: 90px;
+	padding-left: 25px;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	font-size: 16px;
+	background-color: #fff;
+	font-family: Unica One;
+}
+a.custom-pdf-download{
+	color: #111 !important;
+	display: inline-block;
+	text-transform: uppercase;
+	padding-right: 90px;
+	padding-left: 25px;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	font-size: 16px;
+	background-color: #fff;
+	font-family: Unica One;
+	float:right;
+}
+a.single-pdf-download{
+	color: #111 !important;
+	display: inline-block;
+	text-transform: uppercase;
+	padding-right: 90px;
+	padding-left: 25px;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	font-size: 16px;
+	background-color: #fff;
+	font-family: Unica One;
+	float:right;
+	position:relative;
+}
+.pdf-iocn{
+	position: absolute;
+	right: 21px;
+	top: 6px;
+}
+.pdf-iocn::before{
+	content: "\f1c1";
+	font-family: "fontawesome";
+	right: 0px;
+	position: absolute;
+	top: 0px;
+}
+.customClassDocuments{
+	padding-left: 15px !important;
+	padding-right: 15px !important;	
+}
+.customClassDocuments .vc_column-inner{
+	min-height: 250px;
+	position:relative;
+}
+.customClassDocuments .vc_column-inner:hover{
+	background-color: #fff !important;
+	cursor:pointer;
+		transition: all 0.5s ease 0s;
+	-moz-transition: all 0.5s ease 0s;
+	-webkit-transition: all 0.5s ease 0s;
+	-o-transition: all 0.5s ease 0s;
+}
+.progression-team-featured img {
+    max-width: 50%;
+}
+.post-custom-outer {
+    margin-left: -15px;
+    margin-right: -15px;
+}
+.custom-post-raper {
+    width: 33.33%;
+    padding-left: 15px;
+    padding-right: 15px;
+    float: left;
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -o-box-sizing: border-box;
+}
+
+.custom-post-shot {
+	background-color: #F7F8F8;
+	padding: 15px;
+	font-size: 18px;
+	color: #111111;
+	min-height: 250px;
+	font-weight: 400;
+	clear: both;
+	box-shadow: 1px 1px 7px 1px #d2d2d2;
+	-moz-box-shadow: 1px 1px 7px 1px #d2d2d2;
+	-webkit-box-shadow: 1px 1px 7px 1px #d2d2d2;
+	-o-box-shadow: 1px 1px 7px 1px #d2d2d2;
+	margin-bottom: 10px !important;
+	transition: all 0.5s ease 0s;
+	-moz-transition: all 0.5s ease 0s;
+	-webkit-transition: all 0.5s ease 0s;
+	-o-transition: all 0.5s ease 0s;
+	position: relative;
+}
+.custom-post-shot:hover{
+	background-color:transparent;
+	box-shadow: 0px 0px 0px 0px #d2d2d2;
+	-moz-box-shadow: 0px 0px 0px 0px #d2d2d2;
+	-webkit-box-shadow: 0px 0px 0px 0px #d2d2d2;
+	-o-box-shadow: 0px 0px 0px 0px #d2d2d2;
+	cursor:pointer;
+	transition: all 0.5s ease 0s;
+	-moz-transition: all 0.5s ease 0s;
+	-webkit-transition: all 0.5s ease 0s;
+	-o-transition: all 0.5s ease 0s;
+}
+
+
+
+a.custom-pdf-download, .custom-link a, a.single-pdf-download{
+  border: 0;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -o-box-sizing: border-box;
+  box-shadow: inset 0 0 0 1px #111;
+  -moz-box-shadow: inset 0 0 0 1px #111;
+  -webkit-box-shadow: inset 0 0 0 1px #111;
+  -o-box-shadow: inset 0 0 0 1px #111;
+  position: relative;
+}
+a.custom-pdf-download::before, a.custom-pdf-download::after, .custom-link a::before, .custom-link a::after, a.single-pdf-download::before, a.single-pdf-download::after {
+  box-sizing: inherit;
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+a.custom-pdf-download {
+transition: color 0.25s;
+-webkit-transition: color 0.25s;
+-moz-transition: color 0.25s;
+-o-transition: color 0.25s;
+position: absolute;
+right: 15px;
+bottom: 15px;
+}
+.custom-link a {
+	transition: color 0.25s;
+	-webkit-transition: color 0.25s;
+	-moz-transition: color 0.25s;
+	-o-transition: color 0.25s;
+	
+}
+.customClassDocuments h2, .cu-left-padding p{
+    padding-left: 70px;
+}
+a.single-pdf-download {
+  transition: color 0.25s;
+    -webkit-transition: color 0.25s;
+  -moz-transition: color 0.25s;
+  -o-transition: color 0.25s;
+  position:relative;
+}
+a.custom-pdf-download::before, a.custom-pdf-download::after, .custom-link a::before, .custom-link a::after {
+  border: 2px solid transparent;
+  width: 0;
+  height: 0;
+}
+a.single-pdf-download::before, a.single-pdf-download::after {
+  border: 2px solid transparent;
+  width: 0;
+  height: 0;
+}
+a.custom-pdf-download::before {
+  top: 0;
+  left: 0;
+}
+a.custom-pdf-download::after{
+  bottom: 0;
+  right: 0;
+}
+a.single-pdf-download::before {
+  top: 0;
+  left: 0;
+}
+a.single-pdf-download::after{
+  bottom: 0;
+  right: 0;
+}
+.custom-link a::before {
+  top: 0;
+  left: 0;
+}
+.custom-link a::after {
+  bottom: 0;
+  right: 0;
+}
+a.custom-pdf-download:hover {
+  color: #111;
+}
+.custom-link a:hover {
+  color: #111;
+}
+a.single-pdf-download:hover {
+  color: #111;
+}
+.custom-post-shot:hover a.custom-pdf-download::before, .custom-post-shot:hover a.custom-pdf-download::after {
+  width: 100%;
+  height: 100%;
+}
+a.single-pdf-download:hover::before, a.single-pdf-download:hover::after {
+  width: 100%;
+  height: 100%;
+}
+.customClassDocuments:hover .custom-link a::before, .customClassDocuments:hover .custom-link a::after {
+  width: 100%;
+  height: 100%;
+}
+.custom-post-shot:hover a.custom-pdf-download::before {
+  border-top-color: #111;
+  border-right-color: #111;
+  transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+  -webkit-transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+  -moz-transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+  -o-transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+}
+.customClassDocuments:hover .custom-link a::before {
+  border-top-color: #111;
+  border-right-color: #111;
+  transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+  -webkit-transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+  -moz-transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+  -o-transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+}
+a.single-pdf-download:hover::before {
+  border-top-color: #111;
+  border-right-color: #111;
+  transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+  -webkit-transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+  -moz-transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+  -o-transition: width 0.25s ease-out, height 0.25s ease-out 0.25s;
+}
+.custom-post-shot:hover a.custom-pdf-download::after {
+  border-bottom-color: #111;
+  border-left-color: #111;
+  transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+  -webkit-transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+  -moz-transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+  -o-transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+}
+a.single-pdf-download:hover::after {
+  border-bottom-color: #111;
+  border-left-color: #111;
+  transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+  -webkit-transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+  -moz-transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+  -o-transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+}
+.customClassDocuments:hover .custom-link a::after {
+  border-bottom-color: #111;
+  border-left-color: #111;
+  transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+  -webkit-transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+  -moz-transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+  -o-transition: border-color 0s ease-out 0.5s, width 0.25s ease-out 0.5s, height 0.25s ease-out 0.75s;
+}
+
+.custom-post-shot p{
+	margin-bottom:10px;
+}
+p.custom-date{
+	font-size:14px;
+	font-weight:700;
+	margin-bottom:40px;
+}
+
+/****  Logo Opacity  *****/
+.home .logo-inside-nav-pro img{
+  opacity:0;
+}
+
+/****  Custom menu CSS  *****/
+.invested_header_transparent .sf-menu ul{
+	background:transparent;
+	border:0px;
+}
+.menu-pro.sub-menu li a{
+	color: #111 !important;
+	font-size: 16px;
+	text-transform: uppercase;
+	font-family: 'Unica One';
+	opacity: 1;
+}
+.menu-pro.sub-menu2 li a{
+	color: #111111!important;
+	font-size: 16px;
+	text-transform: uppercase;
+	font-family: 'Unica One';
+	opacity:1;
+}
+/****** Footer arrow add *******/
+footer#site-footer ul li a{
+	position: relative;
+    padding-left: 20px;
+}
+footer#site-footer ul li a:hover:before{
+content: "\f101";
+    position: absolute;
+    width: 20px;
+    height: 25px;
+    left: 0px;
+    top: 0px;
+    font-family: "fontawesome";
+}
+.home .menu-pro.sub-menu li a {
+color: #fff !important;
+}
+
+
+
+@media only screen and (max-width: 991px){
+	.custom-post-raper{
+		width:50%;
+		margin-bottom:10px;
+	}
+}
+
+@media only screen and (max-width: 767px) {
+	footer#site-footer {
+		text-align: center;
+	}
+	footer#site-footer .textwidget.custom-html-widget img{
+		float:none!important;
+	}
+	.customClassDocuments .pull-left{
+		display:none;
+		margin-right: 0px!important;
+	}
+	.custom-post-raper{
+		width:100%;
+	}
+	/***** Menu responsive css *****/
+	.menu-pro.sub-menu li a{
+		text-transform: none;
+		font-weight: 600;
+		color: #23272c!important;
+		font-size: 12px;
+		padding: 20px 4%;
+		margin: 0px;
+		font-family: 'Lato';
+	}
+	.customClassDocuments h2, .cu-left-padding p {
+		padding-left: 0px;
+	}
+	.home .menu-pro.sub-menu li a {
+	color: #23272c !important;
+	}
+	
+}
+
